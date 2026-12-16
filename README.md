@@ -16,9 +16,9 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [StockX Product API](#stockx-product-api) | `/v2/stockx/product` | 2 | Retrieve detailed product information from StockX, including market prices, bid/ask data, size variants, and product metadata. |
-| [StockX Search API](#stockx-search-api) | `/v2/stockx/search` | 2 | Search StockX for products by name, brand, SKU, or slug and receive a list of matching items with product IDs, slugs, images, and colorways. |
-| [StockX Trends API](#stockx-trends-api) | `/v2/stockx/trends` | 2 | Retrieve trending products on StockX by category, with options to sort by featured, most active, or release date. |
+| [StockX Product API](#stockx-product-api) | `/v2/stockx/product` | 200 | Retrieve detailed product information from StockX, including market prices, bid/ask data, size variants, and product metadata. |
+| [StockX Search API](#stockx-search-api) | `/v2/stockx/search` | 200 | Search StockX for products by name, brand, SKU, or slug and receive a list of matching items with product IDs, slugs, images, and colorways. |
+| [StockX Trends API](#stockx-trends-api) | `/v2/stockx/trends` | 200 | Retrieve trending products on StockX by category, with options to sort by featured, most active, or release date. |
 
 ## Table of contents
 
@@ -52,7 +52,7 @@ pip install requests        # Python
 
 Retrieve detailed product information from StockX, including market prices, bid/ask data, size variants, and product metadata.
 
-`GET | POST https://api.piloterr.com/v2/stockx/product` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/stockx/product` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -319,7 +319,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search StockX for products by name, brand, SKU, or slug and receive a list of matching items with product IDs, slugs, images, and colorways.
 
-`GET | POST https://api.piloterr.com/v2/stockx/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/stockx/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -426,7 +426,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Retrieve trending products on StockX by category, with options to sort by featured, most active, or release date.
 
-`GET | POST https://api.piloterr.com/v2/stockx/trends` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/stockx/trends` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -573,7 +573,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/stockx/product` **2**, `/v2/stockx/search` **2**, `/v2/stockx/trends` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/stockx/product` **200**, `/v2/stockx/search` **200**, `/v2/stockx/trends` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the StockX API return?
 
